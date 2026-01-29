@@ -1,0 +1,16 @@
+[project]
+name = "olmo3"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "accelerate>=0.33.0",
+    "ai2-olmes",
+    "datasets>=2.19.0",
+    "torch>=2.8.0,<2.9.0",
+    "transformers>=4.57.0",
+]
+
+[tool.uv.sources]
+ai2-olmes = { git = "https://github.com/allenai/olmes.git" }
